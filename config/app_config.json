@@ -18,7 +18,7 @@
     "mainAds": "admob",
     "backupAds": "none",
     "adStatus": true,
-    "interstitialInterval": 3,
+    "interstitialInterval": 2,
     "bannerStatus": false,
     "interstitialStatus": true,
     "nativeStatus": false,
@@ -593,8 +593,8 @@
       "wallpaper_thumbnail": "cinematic-fireworks-loop.webp",
       "wallpaper_url": "cinematic-fireworks-loop.mp4",
       "wallpaper_type": "live",
-      "rewarded": false,
-      "prompt": "Slow motion continuous loop of massive 2027 fireworks exploding over a dark city skyline, dynamic camera panning up, cinematic lighting, 8k video --ar 9:20"
+      "rewarded": true,
+      "prompt": "Slow motion continuous loop of massive 2027 fireworks exploding over a dark city skyline, dynamic camera panning up, cinematic lighting, 8k video, silent video, no audio, no sound --ar 9:20"
     },
     {
       "wallpaper_id": 52,
@@ -604,7 +604,7 @@
       "wallpaper_url": "golden-fluid-2027.mp4",
       "wallpaper_type": "live",
       "rewarded": true,
-      "prompt": "Fluid motion of liquid gold forming the typography 2027, dripping and splashing in slow motion against a black background, 3d render animation --ar 9:20"
+      "prompt": "Fluid motion of liquid gold forming the typography 2027, dripping and splashing in slow motion against a black background, 3d render animation, silent video, no audio, no sound --ar 9:20"
     },
     {
       "wallpaper_id": 53,
@@ -613,8 +613,8 @@
       "wallpaper_thumbnail": "neon-rain-panning.webp",
       "wallpaper_url": "neon-rain-panning.mp4",
       "wallpaper_type": "live",
-      "rewarded": false,
-      "prompt": "Camera moving forward through a cyberpunk street under neon rain, a giant glowing 2027 hologram flickering in the distance, looping video --ar 9:20"
+      "rewarded": true,
+      "prompt": "Camera moving forward through a cyberpunk street under neon rain, a giant glowing 2027 hologram flickering in the distance, looping video, silent video, no audio, no sound --ar 9:20"
     },
     {
       "wallpaper_id": 54,
@@ -624,7 +624,7 @@
       "wallpaper_url": "confetti-slow-motion.mp4",
       "wallpaper_type": "live",
       "rewarded": true,
-      "prompt": "Slow motion falling metallic confetti in gold and silver, tumbling downwards continuously past a glowing 2027 sign, festive motion --ar 9:20"
+      "prompt": "Slow motion falling metallic confetti in gold and silver, tumbling downwards continuously past a glowing 2027 sign, festive motion, silent video, no audio, no sound --ar 9:20"
     },
     {
       "wallpaper_id": 55,
@@ -633,8 +633,8 @@
       "wallpaper_thumbnail": "3d-spinning-2027.webp",
       "wallpaper_url": "3d-spinning-2027.mp4",
       "wallpaper_type": "live",
-      "rewarded": false,
-      "prompt": "Seamless 360 degree spinning 3D text of 2027 in rose gold, floating in a dark elegant studio lighting setup, smooth rotation --ar 9:20"
+      "rewarded": true,
+      "prompt": "Seamless 360 degree spinning 3D text of 2027 in rose gold, floating in a dark elegant studio lighting setup, smooth rotation, silent video, no audio, no sound --ar 9:20"
     },
     {
       "wallpaper_id": 56,
@@ -644,7 +644,7 @@
       "wallpaper_url": "cyberpunk-city-drive.mp4",
       "wallpaper_type": "live",
       "rewarded": true,
-      "prompt": "First person view driving a synthwave car towards a neon sunset forming the numbers 2027, looping outrun grid animation --ar 9:20"
+      "prompt": "First person view driving a synthwave car towards a neon sunset forming the numbers 2027, looping outrun grid animation, silent video, no audio, no sound --ar 9:20"
     },
     {
       "wallpaper_id": 57,
@@ -653,8 +653,8 @@
       "wallpaper_thumbnail": "abstract-laser-show.webp",
       "wallpaper_url": "abstract-laser-show.mp4",
       "wallpaper_type": "live",
-      "rewarded": false,
-      "prompt": "Abstract laser show animation, beams of light intersecting to reveal 2027, dynamic club lighting, volumetric smoke moving in background --ar 9:20"
+      "rewarded": true,
+      "prompt": "Abstract laser show animation, beams of light intersecting to reveal 2027, dynamic club lighting, volumetric smoke moving in background, silent video, no audio, no sound --ar 9:20"
     },
     {
       "wallpaper_id": 58,
@@ -664,7 +664,7 @@
       "wallpaper_url": "sparkler-drawing-2027.mp4",
       "wallpaper_type": "live",
       "rewarded": true,
-      "prompt": "Motion tracking shot of a glowing sparkler writing 2027 in the air, sparks flying in slow motion, dark atmospheric background --ar 9:20"
+      "prompt": "Motion tracking shot of a glowing sparkler writing 2027 in the air, sparks flying in slow motion, dark atmospheric background, silent video, no audio, no sound --ar 9:20"
     },
     {
       "wallpaper_id": 59,
@@ -673,9 +673,638 @@
       "wallpaper_thumbnail": "champagne-bubbles.webp",
       "wallpaper_url": "champagne-bubbles.mp4",
       "wallpaper_type": "live",
+      "rewarded": true,
+      "prompt": "Macro video of champagne bubbles rapidly rising in a glass, with 2027 written in floating bokeh that moves upwards, fluid dynamics, silent video, no audio, no sound --ar 9:16"
+    },
+    {
+      "wallpaper_id": 60,
+      "category_name": "Live Motion 2027",
+      "wallpaper_name": "Midnight Clock Countdown",
+      "wallpaper_thumbnail": "midnight-clock-countdown.webp",
+      "wallpaper_url": "midnight-clock-countdown.mp4",
+      "wallpaper_type": "live",
+      "rewarded": true,
+      "prompt": "Close-up cinematic video of an ornate golden vintage clock face, hands ticking towards 12 midnight, glowing golden gears turning, subtle burst of sparks revealing 2027, smooth seamless loop, 8k, silent video, no audio, no sound --ar 9:16"
+    },
+    {
+      "wallpaper_id": 61,
+      "category_name": "Live Motion 2027",
+      "wallpaper_name": "Drone Fireworks Flythrough",
+      "wallpaper_thumbnail": "drone-fireworks-flythrough.webp",
+      "wallpaper_url": "drone-fireworks-flythrough.mp4",
+      "wallpaper_type": "live",
+      "rewarded": true,
+      "prompt": "Dynamic FPV drone shot gliding smoothly through exploding golden and sapphire 2027 fireworks in the midnight sky, glowing embers drifting past the camera lens, slow motion, ultra realistic video, silent video, no audio, no sound --ar 9:16"
+    },
+    {
+      "wallpaper_id": 62,
+      "category_name": "Live Motion 2027",
+      "wallpaper_name": "Floating Sky Lanterns",
+      "wallpaper_thumbnail": "floating-sky-lanterns.webp",
+      "wallpaper_url": "floating-sky-lanterns.mp4",
+      "wallpaper_type": "live",
+      "rewarded": true,
+      "prompt": "Hundreds of warm glowing paper sky lanterns slowly ascending into a starry indigo night sky, distant lanterns aligning to softly glow 2027, tranquil upward camera drift, seamless loop, silent video, no audio, no sound --ar 9:16"
+    },
+    {
+      "wallpaper_id": 63,
+      "category_name": "Live Motion 2027",
+      "wallpaper_name": "Neon Kanji Rain Loop",
+      "wallpaper_thumbnail": "neon-kanji-rain-loop.webp",
+      "wallpaper_url": "neon-kanji-rain-loop.mp4",
+      "wallpaper_type": "live",
+      "rewarded": true,
+      "prompt": "Steady atmospheric shot of a rain-soaked cyberpunk Tokyo alley at night, vertical neon signs and a bright 2027 hologram flickering gently, raindrops rippling in glowing puddles, seamless loop, silent video, no audio, no sound --ar 9:16"
+    },
+    {
+      "wallpaper_id": 64,
+      "category_name": "Live Motion 2027",
+      "wallpaper_name": "Liquid Chrome 2027",
+      "wallpaper_thumbnail": "liquid-chrome-2027.webp",
+      "wallpaper_url": "liquid-chrome-2027.mp4",
+      "wallpaper_type": "live",
+      "rewarded": true,
+      "prompt": "Hypnotic 3D fluid animation of molten liquid chrome and silver rippling smoothly to morph into sleek 2027 numbers, iridescent reflections on a pure obsidian black backdrop, 60fps smooth loop, silent video, no audio, no sound --ar 9:16"
+    },
+    {
+      "wallpaper_id": 65,
+      "category_name": "Live Motion 2027",
+      "wallpaper_name": "Cosmic Nebula 2027",
+      "wallpaper_thumbnail": "cosmic-nebula-2027.webp",
+      "wallpaper_url": "cosmic-nebula-2027.mp4",
+      "wallpaper_type": "live",
+      "rewarded": true,
+      "prompt": "Deep space time-lapse animation of swirling violet and gold cosmic nebula clouds slowly rotating around glowing starlight forming 2027, twinkling stars and shooting meteors, 8k sci-fi loop, silent video, no audio, no sound --ar 9:16"
+    },
+    {
+      "wallpaper_id": 66,
+      "category_name": "Live Motion 2027",
+      "wallpaper_name": "Gold Dust Snowfall",
+      "wallpaper_thumbnail": "gold-dust-snowfall.webp",
+      "wallpaper_url": "gold-dust-snowfall.mp4",
+      "wallpaper_type": "live",
+      "rewarded": true,
+      "prompt": "Delicate shimmering gold dust and glowing bokeh particles drifting slowly downward like snow across a matte black velvet background, illuminating sleek 3D metallic 2027 text, luxury seamless loop, silent video, no audio, no sound --ar 9:16"
+    },
+    {
+      "wallpaper_id": 67,
+      "category_name": "Live Motion 2027",
+      "wallpaper_name": "Holographic Glitch 2027",
+      "wallpaper_thumbnail": "holographic-glitch-2027.webp",
+      "wallpaper_url": "holographic-glitch-2027.mp4",
+      "wallpaper_type": "live",
+      "rewarded": true,
+      "prompt": "Futuristic holographic projection of 2027 pulsing with subtle RGB chromatic aberration, digital scanlines sweeping vertically, glowing cyan and magenta energy arcs, dark cyber background, looping video, silent video, no audio, no sound --ar 9:16"
+    },
+    {
+      "wallpaper_id": 68,
+      "category_name": "Live Motion 2027",
+      "wallpaper_name": "Disco Ball Party Loop",
+      "wallpaper_thumbnail": "disco-ball-party-loop.webp",
+      "wallpaper_url": "disco-ball-party-loop.mp4",
+      "wallpaper_type": "live",
+      "rewarded": true,
+      "prompt": "Slowly rotating mirror disco ball casting hundreds of dancing colorful light beams across a dark club ceiling, glowing 2027 neon sign shimmering softly in the background, retro festive loop, silent video, no audio, no sound --ar 9:16"
+    },
+    {
+      "wallpaper_id": 69,
+      "category_name": "Live Motion 2027",
+      "wallpaper_name": "Bioluminescent Beach 2027",
+      "wallpaper_thumbnail": "bioluminescent-beach-2027.webp",
+      "wallpaper_url": "bioluminescent-beach-2027.mp4",
+      "wallpaper_type": "live",
+      "rewarded": true,
+      "prompt": "Relaxing midnight beach video with glowing electric blue bioluminescent waves gently rolling onto dark sand, distant colorful 2027 fireworks reflecting on the wet shore, seamless ocean loop, silent video, no audio, no sound --ar 9:16"
+    },
+    {
+      "wallpaper_id": 70,
+      "category_name": "Live Motion 2027",
+      "wallpaper_name": "Eiffel Tower Sparkle Loop",
+      "wallpaper_thumbnail": "eiffel-tower-sparkle-loop.webp",
+      "wallpaper_url": "eiffel-tower-sparkle-loop.mp4",
+      "wallpaper_type": "live",
+      "rewarded": true,
+      "prompt": "Cinematic night video of the Eiffel Tower shimmering with thousands of twinkling golden strobe lights, slow motion 2027 fireworks blooming behind the tower, gentle camera zoom, 8k seamless loop, silent video, no audio, no sound --ar 9:16"
+    },
+    {
+      "wallpaper_id": 71,
+      "category_name": "Fireworks 2027",
+      "wallpaper_name": "Singapore Marina Bay 2027",
+      "wallpaper_thumbnail": "singapore-marina-bay-2027.webp",
+      "wallpaper_url": "singapore-marina-bay-2027.webp",
+      "wallpaper_type": "static",
       "rewarded": false,
-      "prompt": "Macro video of champagne bubbles rapidly rising in a glass, with 2027 written in floating bokeh that moves upwards, fluid dynamics --ar 9:20"
+      "prompt": "Spectacular 2027 new year fireworks exploding above Marina Bay Sands in Singapore, mirror-like colorful reflections on the bay water, futuristic skyline glowing at midnight, ultra sharp 8k photography --ar 9:20"
+    },
+    {
+      "wallpaper_id": 72,
+      "category_name": "Fireworks 2027",
+      "wallpaper_name": "Rio Copacabana Fireworks",
+      "wallpaper_thumbnail": "rio-copacabana-fireworks.webp",
+      "wallpaper_url": "rio-copacabana-fireworks.webp",
+      "wallpaper_type": "static",
+      "rewarded": true,
+      "prompt": "Massive golden and emerald 2027 fireworks illuminating Copacabana Beach in Rio de Janeiro, glowing Sugarloaf Mountain silhouette, vibrant reflections on ocean waves, photorealistic 8k --ar 9:20"
+    },
+    {
+      "wallpaper_id": 73,
+      "category_name": "Fireworks 2027",
+      "wallpaper_name": "Hong Kong Harbour 2027",
+      "wallpaper_thumbnail": "hong-kong-harbour-2027.webp",
+      "wallpaper_url": "hong-kong-harbour-2027.webp",
+      "wallpaper_type": "static",
+      "rewarded": false,
+      "prompt": "Dazzling 2027 new year pyrotechnics and laser show over Hong Kong Victoria Harbour, illuminated skyscrapers with giant 2027 LED display, dramatic reflections on dark water, cinematic 8k --ar 9:20"
+    },
+    {
+      "wallpaper_id": 74,
+      "category_name": "Fireworks 2027",
+      "wallpaper_name": "Seoul Lotte Tower 2027",
+      "wallpaper_thumbnail": "seoul-lotte-tower-2027.webp",
+      "wallpaper_url": "seoul-lotte-tower-2027.webp",
+      "wallpaper_type": "static",
+      "rewarded": true,
+      "prompt": "Lotte World Tower in Seoul erupting with spiral golden and magenta 2027 fireworks against a crisp winter night sky, glowing Han River below, ultra detailed architectural night photography --ar 9:20"
+    },
+    {
+      "wallpaper_id": 75,
+      "category_name": "Fireworks 2027",
+      "wallpaper_name": "Taipei 101 Fireworks 2027",
+      "wallpaper_thumbnail": "taipei-101-fireworks-2027.webp",
+      "wallpaper_url": "taipei-101-fireworks-2027.webp",
+      "wallpaper_type": "static",
+      "rewarded": false,
+      "prompt": "Iconic Taipei 101 skyscraper bursting from every tier with vibrant multi-colored 2027 fireworks, glowing city streets below, dramatic smoke trails lit by neon, hyperrealistic 8k --ar 9:20"
+    },
+    {
+      "wallpaper_id": 76,
+      "category_name": "Fireworks 2027",
+      "wallpaper_name": "Las Vegas Strip 2027",
+      "wallpaper_thumbnail": "las-vegas-strip-2027.webp",
+      "wallpaper_url": "las-vegas-strip-2027.webp",
+      "wallpaper_type": "static",
+      "rewarded": true,
+      "prompt": "Aerial night view of Las Vegas Strip celebrating 2027, synchronized golden and crimson fireworks launching from luxury hotel rooftops, dazzling neon lights, high contrast 8k wallpaper --ar 9:20"
+    },
+    {
+      "wallpaper_id": 77,
+      "category_name": "Fireworks 2027",
+      "wallpaper_name": "Berlin Brandenburg 2027",
+      "wallpaper_thumbnail": "berlin-brandenburg-2027.webp",
+      "wallpaper_url": "berlin-brandenburg-2027.webp",
+      "wallpaper_type": "static",
+      "rewarded": false,
+      "prompt": "Historic Brandenburg Gate in Berlin illuminated in warm gold with gigantic colorful 2027 fireworks bursting directly overhead, festive midnight atmosphere, crisp photorealistic 8k --ar 9:20"
+    },
+    {
+      "wallpaper_id": 78,
+      "category_name": "Fireworks 2027",
+      "wallpaper_name": "Kuala Lumpur Petronas 2027",
+      "wallpaper_thumbnail": "kuala-lumpur-petronas-2027.webp",
+      "wallpaper_url": "kuala-lumpur-petronas-2027.webp",
+      "wallpaper_type": "static",
+      "rewarded": true,
+      "prompt": "Petronas Twin Towers in Kuala Lumpur gleaming silver at midnight surrounded by breathtaking golden and turquoise 2027 fireworks, dramatic sky, ultra HD vertical composition --ar 9:20"
+    },
+    {
+      "wallpaper_id": 79,
+      "category_name": "Fireworks 2027",
+      "wallpaper_name": "Venice Canal Fireworks 2027",
+      "wallpaper_thumbnail": "venice-canal-fireworks-2027.webp",
+      "wallpaper_url": "venice-canal-fireworks-2027.webp",
+      "wallpaper_type": "static",
+      "rewarded": false,
+      "prompt": "Romantic Venice Grand Canal at midnight with traditional gondolas silhouetted against shimmering reflections of massive 2027 golden fireworks in the night sky, cinematic 8k --ar 9:20"
+    },
+    {
+      "wallpaper_id": 80,
+      "category_name": "Fireworks 2027",
+      "wallpaper_name": "Aurora Fireworks 2027",
+      "wallpaper_thumbnail": "aurora-fireworks-2027.webp",
+      "wallpaper_url": "aurora-fireworks-2027.webp",
+      "wallpaper_type": "static",
+      "rewarded": true,
+      "prompt": "Magical Arctic night sky where dancing emerald Aurora Borealis blends with bright golden 2027 fireworks above a frozen mountain lake, mirror reflection, ethereal 8k photography --ar 9:20"
+    },
+    {
+      "wallpaper_id": 81,
+      "category_name": "Golden Elegance",
+      "wallpaper_name": "Gold Leaf Calligraphy 2027",
+      "wallpaper_thumbnail": "gold-leaf-calligraphy-2027.webp",
+      "wallpaper_url": "gold-leaf-calligraphy-2027.webp",
+      "wallpaper_type": "static",
+      "rewarded": false,
+      "prompt": "Handcrafted 2027 calligraphy embossed in textured 24k gold leaf on deep matte black artisan paper, delicate gold flakes scattered around, soft studio rim light, macro 8k --ar 9:20"
+    },
+    {
+      "wallpaper_id": 82,
+      "category_name": "Golden Elegance",
+      "wallpaper_name": "Champagne Gold Ribbon 2027",
+      "wallpaper_thumbnail": "champagne-gold-ribbon-2027.webp",
+      "wallpaper_url": "champagne-gold-ribbon-2027.webp",
+      "wallpaper_type": "static",
+      "rewarded": true,
+      "prompt": "Graceful flowing satin ribbons in metallic champagne gold twisting through dark air to form the numbers 2027, sparkling micro-glitter trails, luxurious 3D render, 8k --ar 9:20"
+    },
+    {
+      "wallpaper_id": 83,
+      "category_name": "Golden Elegance",
+      "wallpaper_name": "Obsidian and Gold 2027",
+      "wallpaper_thumbnail": "obsidian-and-gold-2027.webp",
+      "wallpaper_url": "obsidian-and-gold-2027.webp",
+      "wallpaper_type": "static",
+      "rewarded": false,
+      "prompt": "Sculpted geometric 2027 carved from glossy black obsidian stone with glowing molten gold Kintsugi veins running through the edges, dramatic luxury lighting, octane render 8k --ar 9:20"
+    },
+    {
+      "wallpaper_id": 84,
+      "category_name": "Golden Elegance",
+      "wallpaper_name": "Golden Crown Emblem 2027",
+      "wallpaper_thumbnail": "golden-crown-emblem-2027.webp",
+      "wallpaper_url": "golden-crown-emblem-2027.webp",
+      "wallpaper_type": "static",
+      "rewarded": true,
+      "prompt": "Regal metallic gold 2027 crest crowned with an intricate golden laurel wreath, centered on dark charcoal textured leather, subtle volumetric spotlight, ultra premium 8k --ar 9:20"
+    },
+    {
+      "wallpaper_id": 85,
+      "category_name": "Golden Elegance",
+      "wallpaper_name": "Royal Navy Gold 2027",
+      "wallpaper_thumbnail": "royal-navy-gold-2027.webp",
+      "wallpaper_url": "royal-navy-gold-2027.webp",
+      "wallpaper_type": "static",
+      "rewarded": false,
+      "prompt": "Luxurious 3D polished gold 2027 typography set against a deep midnight royal navy velvet backdrop, delicate golden stars and fine filigree border, high-end editorial aesthetic --ar 9:20"
+    },
+    {
+      "wallpaper_id": 86,
+      "category_name": "Golden Elegance",
+      "wallpaper_name": "Molten Gold Spark 2027",
+      "wallpaper_thumbnail": "molten-gold-spark-2027.webp",
+      "wallpaper_url": "molten-gold-spark-2027.webp",
+      "wallpaper_type": "static",
+      "rewarded": true,
+      "prompt": "Glowing white-hot molten gold forged into bold 2027 numerals, shower of bright golden embers and sparks erupting against a pitch black background, hyperrealistic 8k --ar 9:20"
+    },
+    {
+      "wallpaper_id": 87,
+      "category_name": "Golden Elegance",
+      "wallpaper_name": "Golden Feather Luxury 2027",
+      "wallpaper_thumbnail": "golden-feather-luxury-2027.webp",
+      "wallpaper_url": "golden-feather-luxury-2027.webp",
+      "wallpaper_type": "static",
+      "rewarded": false,
+      "prompt": "Delicate metallic gold peacock feathers floating gracefully around sleek serif 2027 typography, dark onyx background with warm golden shimmer, exquisite detail, 8k --ar 9:20"
+    },
+    {
+      "wallpaper_id": 88,
+      "category_name": "Golden Elegance",
+      "wallpaper_name": "Gold Wireframe 2027",
+      "wallpaper_thumbnail": "gold-wireframe-2027.webp",
+      "wallpaper_url": "gold-wireframe-2027.webp",
+      "wallpaper_type": "static",
+      "rewarded": true,
+      "prompt": "Modern architectural 3D wireframe sculpture of 2027 crafted from thin luminous gold rods and glowing diamond nodes, pure AMOLED black background, ultra clean 8k render --ar 9:20"
+    },
+    {
+      "wallpaper_id": 89,
+      "category_name": "Golden Elegance",
+      "wallpaper_name": "Vintage Baroque Gold 2027",
+      "wallpaper_thumbnail": "vintage-baroque-gold-2027.webp",
+      "wallpaper_url": "vintage-baroque-gold-2027.webp",
+      "wallpaper_type": "static",
+      "rewarded": false,
+      "prompt": "Ornate Baroque gold ornamental frame encircling bold antique brass 2027 numerals, rich dark espresso background, museum-quality metallic reflections, 8k resolution --ar 9:20"
+    },
+    {
+      "wallpaper_id": 90,
+      "category_name": "Golden Elegance",
+      "wallpaper_name": "Platinum and Gold 2027",
+      "wallpaper_thumbnail": "platinum-and-gold-2027.webp",
+      "wallpaper_url": "platinum-and-gold-2027.webp",
+      "wallpaper_type": "static",
+      "rewarded": true,
+      "prompt": "Dual-tone luxury 2027 numbers crafted from intertwined brushed platinum and mirror-polished 24k gold, resting on reflective black glass, sharp studio lighting, 8k --ar 9:20"
+    },
+    {
+      "wallpaper_id": 91,
+      "category_name": "Neon Cyberpunk",
+      "wallpaper_name": "Cyber Samurai 2027",
+      "wallpaper_thumbnail": "cyber-samurai-2027.webp",
+      "wallpaper_url": "cyber-samurai-2027.webp",
+      "wallpaper_type": "static",
+      "rewarded": false,
+      "prompt": "Futuristic cyber samurai standing on a neon-lit rooftop holding a glowing cyan katana, massive holographic 2027 billboard glowing in the misty cyberpunk skyline behind, 8k --ar 9:20"
+    },
+    {
+      "wallpaper_id": 92,
+      "category_name": "Neon Cyberpunk",
+      "wallpaper_name": "Neon Tokyo Alley 2027",
+      "wallpaper_thumbnail": "neon-tokyo-alley-2027.webp",
+      "wallpaper_url": "neon-tokyo-alley-2027.webp",
+      "wallpaper_type": "static",
+      "rewarded": true,
+      "prompt": "Narrow rain-drenched futuristic Tokyo backstreet packed with glowing magenta and electric blue neon tubes, central overhead neon arch displaying 2027, cinematic ray tracing, 8k --ar 9:20"
+    },
+    {
+      "wallpaper_id": 93,
+      "category_name": "Neon Cyberpunk",
+      "wallpaper_name": "Futuristic Portal 2027",
+      "wallpaper_thumbnail": "futuristic-portal-2027.webp",
+      "wallpaper_url": "futuristic-portal-2027.webp",
+      "wallpaper_type": "static",
+      "rewarded": false,
+      "prompt": "Glowing circular sci-fi dimensional portal in electric purple and cyan standing in a dark metallic corridor, floating neon 2027 emblem shining inside the vortex, unreal engine 5 --ar 9:20"
+    },
+    {
+      "wallpaper_id": 94,
+      "category_name": "Neon Cyberpunk",
+      "wallpaper_name": "Vaporwave Statue 2027",
+      "wallpaper_thumbnail": "vaporwave-statue-2027.webp",
+      "wallpaper_url": "vaporwave-statue-2027.webp",
+      "wallpaper_type": "static",
+      "rewarded": true,
+      "prompt": "Classical marble bust wearing glowing neon visor sunglasses, surrounded by floating pink palm trees, wireframe spheres, and bright chrome 2027 text, retrowave vaporwave aesthetic --ar 9:20"
+    },
+    {
+      "wallpaper_id": 95,
+      "category_name": "Neon Cyberpunk",
+      "wallpaper_name": "Cyber Motorcycle 2027",
+      "wallpaper_thumbnail": "cyber-motorcycle-2027.webp",
+      "wallpaper_url": "cyber-motorcycle-2027.webp",
+      "wallpaper_type": "static",
+      "rewarded": false,
+      "prompt": "Sleek futuristic cyberpunk superbike parked on wet asphalt with glowing neon wheel rims, giant glowing 2027 hologram reflected on the bike's carbon fiber body, Akira inspired, 8k --ar 9:20"
+    },
+    {
+      "wallpaper_id": 96,
+      "category_name": "Neon Cyberpunk",
+      "wallpaper_name": "Matrix Code 2027",
+      "wallpaper_thumbnail": "matrix-code-2027.webp",
+      "wallpaper_url": "matrix-code-2027.webp",
+      "wallpaper_type": "static",
+      "rewarded": true,
+      "prompt": "Cascading streams of luminous emerald green digital code rain parting in the center to form crisp glowing 3D numbers 2027, deep black cyber void, razor-sharp 8k --ar 9:20"
+    },
+    {
+      "wallpaper_id": 97,
+      "category_name": "Neon Cyberpunk",
+      "wallpaper_name": "Laser Grid Horizon 2027",
+      "wallpaper_thumbnail": "laser-grid-horizon-2027.webp",
+      "wallpaper_url": "laser-grid-horizon-2027.webp",
+      "wallpaper_type": "static",
+      "rewarded": false,
+      "prompt": "Endless glowing neon magenta laser grid stretching toward jagged digital mountains under a starry sky, colossal glowing neon 2027 rising like a sun on the horizon, 8k --ar 9:20"
+    },
+    {
+      "wallpaper_id": 98,
+      "category_name": "Neon Cyberpunk",
+      "wallpaper_name": "Neon Cat Silhouette 2027",
+      "wallpaper_thumbnail": "neon-cat-silhouette-2027.webp",
+      "wallpaper_url": "neon-cat-silhouette-2027.webp",
+      "wallpaper_type": "static",
+      "rewarded": true,
+      "prompt": "Cyberpunk stray cat with glowing cybernetic collar sitting on a rainy ledge overlooking a sprawling neon metropolis, giant 2027 holographic sign lighting up the night sky, 8k --ar 9:20"
+    },
+    {
+      "wallpaper_id": 99,
+      "category_name": "Neon Cyberpunk",
+      "wallpaper_name": "Mech Robot 2027",
+      "wallpaper_thumbnail": "mech-robot-2027.webp",
+      "wallpaper_url": "mech-robot-2027.webp",
+      "wallpaper_type": "static",
+      "rewarded": false,
+      "prompt": "Close-up of a sleek matte-black futuristic humanoid android with glowing cyan optical circuits and holographic 2027 floating above its metallic hand, dark sci-fi studio lighting --ar 9:20"
+    },
+    {
+      "wallpaper_id": 100,
+      "category_name": "Neon Cyberpunk",
+      "wallpaper_name": "Plasma Energy 2027",
+      "wallpaper_thumbnail": "plasma-energy-2027.webp",
+      "wallpaper_url": "plasma-energy-2027.webp",
+      "wallpaper_type": "static",
+      "rewarded": true,
+      "prompt": "High-voltage electric blue and violet plasma lightning bolts crackling inside a dark glass chamber, converging dynamically to illuminate bold 2027 typography, intense glow, 8k --ar 9:20"
+    },
+    {
+      "wallpaper_id": 101,
+      "category_name": "Minimalist 2027",
+      "wallpaper_name": "Paper Cutout 2027",
+      "wallpaper_thumbnail": "paper-cutout-2027.webp",
+      "wallpaper_url": "paper-cutout-2027.webp",
+      "wallpaper_type": "static",
+      "rewarded": false,
+      "prompt": "Layered minimalist 3D paper cutout art in soft cream, blush pink, and warm gold tones, delicately revealing the numbers 2027 in the center, soft ambient shadows, clean aesthetic --ar 9:20"
+    },
+    {
+      "wallpaper_id": 102,
+      "category_name": "Minimalist 2027",
+      "wallpaper_name": "Sage Green Minimal 2027",
+      "wallpaper_thumbnail": "sage-green-minimal-2027.webp",
+      "wallpaper_url": "sage-green-minimal-2027.webp",
+      "wallpaper_type": "static",
+      "rewarded": true,
+      "prompt": "Calming matte sage green background with ultra-thin ivory serif 2027 centered in wide negative space, delicate botanical leaf shadow in the corner, serene modern aesthetic --ar 9:20"
+    },
+    {
+      "wallpaper_id": 103,
+      "category_name": "Minimalist 2027",
+      "wallpaper_name": "Midnight Blue Clean 2027",
+      "wallpaper_thumbnail": "midnight-blue-clean-2027.webp",
+      "wallpaper_url": "midnight-blue-clean-2027.webp",
+      "wallpaper_type": "static",
+      "rewarded": false,
+      "prompt": "Deep smooth midnight blue gradient background with crisp minimal silver 2027 typography and a single tiny glowing North Star above, uncluttered elegant phone wallpaper --ar 9:20"
+    },
+    {
+      "wallpaper_id": 104,
+      "category_name": "Minimalist 2027",
+      "wallpaper_name": "Monochrome Grid 2027",
+      "wallpaper_thumbnail": "monochrome-grid-2027.webp",
+      "wallpaper_url": "monochrome-grid-2027.webp",
+      "wallpaper_type": "static",
+      "rewarded": true,
+      "prompt": "Minimalist Swiss design architectural grid in light gray lines on an off-white canvas, sleek geometric black 2027 typography aligned with a single vermilion red dot accent --ar 9:20"
+    },
+    {
+      "wallpaper_id": 105,
+      "category_name": "Minimalist 2027",
+      "wallpaper_name": "Zen Japanese Brush 2027",
+      "wallpaper_thumbnail": "zen-japanese-brush-2027.webp",
+      "wallpaper_url": "zen-japanese-brush-2027.webp",
+      "wallpaper_type": "static",
+      "rewarded": false,
+      "prompt": "Minimalist Japanese sumi-e ink brush painting of an enso circle on textured warm rice paper, clean modern black 2027 centered inside with a tiny red hanko stamp, zen aesthetic --ar 9:20"
+    },
+    {
+      "wallpaper_id": 106,
+      "category_name": "Minimalist 2027",
+      "wallpaper_name": "Frosted Ice 2027",
+      "wallpaper_thumbnail": "frosted-ice-2027.webp",
+      "wallpaper_url": "frosted-ice-2027.webp",
+      "wallpaper_type": "static",
+      "rewarded": true,
+      "prompt": "Clean winter minimalist design of crisp white 2027 typography seen subtly through translucent frosted ice glass, cool glacier blue soft gradient behind, ultra crisp 4k --ar 9:20"
+    },
+    {
+      "wallpaper_id": 107,
+      "category_name": "Minimalist 2027",
+      "wallpaper_name": "Clay 3D Pastel 2027",
+      "wallpaper_thumbnail": "clay-3d-pastel-2027.webp",
+      "wallpaper_url": "clay-3d-pastel-2027.webp",
+      "wallpaper_type": "static",
+      "rewarded": false,
+      "prompt": "Soft matte 3D clay render of rounded inflated 2027 numbers in pastel mint, lilac, and butter yellow floating gently on a clean light gray backdrop, playful minimalist aesthetic --ar 9:20"
+    },
+    {
+      "wallpaper_id": 108,
+      "category_name": "Minimalist 2027",
+      "wallpaper_name": "Neon Outline Minimal 2027",
+      "wallpaper_thumbnail": "neon-outline-minimal-2027.webp",
+      "wallpaper_url": "neon-outline-minimal-2027.webp",
+      "wallpaper_type": "static",
+      "rewarded": true,
+      "prompt": "Ultra clean AMOLED pure black background featuring a single razor-thin glowing white neon outline of 2027 in the center, zero clutter, battery-saving minimalist wallpaper --ar 9:20"
+    },
+    {
+      "wallpaper_id": 109,
+      "category_name": "Minimalist 2027",
+      "wallpaper_name": "Warm Sand Minimal 2027",
+      "wallpaper_thumbnail": "warm-sand-minimal-2027.webp",
+      "wallpaper_url": "warm-sand-minimal-2027.webp",
+      "wallpaper_type": "static",
+      "rewarded": false,
+      "prompt": "Smooth wind-sculpted desert sand dunes at golden hour with minimalist shadows, clean thin white 2027 typography floating in the calm pastel sky above, tranquil aesthetic --ar 9:20"
+    },
+    {
+      "wallpaper_id": 110,
+      "category_name": "Minimalist 2027",
+      "wallpaper_name": "Sunrise Horizon 2027",
+      "wallpaper_thumbnail": "sunrise-horizon-2027.webp",
+      "wallpaper_url": "sunrise-horizon-2027.webp",
+      "wallpaper_type": "static",
+      "rewarded": true,
+      "prompt": "Minimalist flat vector art of the first sunrise of 2027 over a calm ocean horizon, smooth gradient from deep indigo to warm coral and gold, clean thin white 2027 text --ar 9:20"
+    },
+    {
+      "wallpaper_id": 111,
+      "category_name": "Festive Countdown",
+      "wallpaper_name": "Rooftop Party 2027",
+      "wallpaper_thumbnail": "rooftop-party-2027.webp",
+      "wallpaper_url": "rooftop-party-2027.webp",
+      "wallpaper_type": "static",
+      "rewarded": false,
+      "prompt": "Glamorous New Year Eve rooftop terrace decorated with warm string lights, glowing 2027 marquee sign, city skyline twinkling with fireworks in the distance, bokeh depth of field, 8k --ar 9:20"
+    },
+    {
+      "wallpaper_id": 112,
+      "category_name": "Festive Countdown",
+      "wallpaper_name": "Golden Hourglass 2027",
+      "wallpaper_thumbnail": "golden-hourglass-2027.webp",
+      "wallpaper_url": "golden-hourglass-2027.webp",
+      "wallpaper_type": "static",
+      "rewarded": true,
+      "prompt": "Ornate crystal and brass hourglass on a dark wooden table, glowing golden stardust trickling down to form the final seconds into 2027, magical warm rim lighting, hyperrealistic 8k --ar 9:20"
+    },
+    {
+      "wallpaper_id": 113,
+      "category_name": "Festive Countdown",
+      "wallpaper_name": "Fairy Lights Jar 2027",
+      "wallpaper_thumbnail": "fairy-lights-jar-2027.webp",
+      "wallpaper_url": "fairy-lights-jar-2027.webp",
+      "wallpaper_type": "static",
+      "rewarded": false,
+      "prompt": "Aesthetic glass mason jar overflowing with warm golden fairy lights on a snowy windowsill at midnight, soft bokeh 2027 glowing outside in the dark night, cozy festive photography --ar 9:20"
+    },
+    {
+      "wallpaper_id": 114,
+      "category_name": "Festive Countdown",
+      "wallpaper_name": "Starry Campfire 2027",
+      "wallpaper_thumbnail": "starry-campfire-2027.webp",
+      "wallpaper_url": "starry-campfire-2027.webp",
+      "wallpaper_type": "static",
+      "rewarded": true,
+      "prompt": "Cozy winter glamping tent glowing warmly beside a crackling campfire under a crystal-clear starry sky, sparks rising toward subtle glowing 2027 constellations, cinematic 8k --ar 9:20"
+    },
+    {
+      "wallpaper_id": 115,
+      "category_name": "Festive Countdown",
+      "wallpaper_name": "Velvet Gift Box 2027",
+      "wallpaper_thumbnail": "velvet-gift-box-2027.webp",
+      "wallpaper_url": "velvet-gift-box-2027.webp",
+      "wallpaper_type": "static",
+      "rewarded": false,
+      "prompt": "Luxurious midnight black velvet gift box opening slightly to release a dazzling burst of golden light, confetti, and floating 3D 2027 numbers, magical studio photography, 8k --ar 9:20"
+    },
+    {
+      "wallpaper_id": 116,
+      "category_name": "Festive Countdown",
+      "wallpaper_name": "Ferris Wheel Midnight 2027",
+      "wallpaper_thumbnail": "ferris-wheel-midnight-2027.webp",
+      "wallpaper_url": "ferris-wheel-midnight-2027.webp",
+      "wallpaper_type": "static",
+      "rewarded": true,
+      "prompt": "Giant illuminated carnival Ferris wheel glowing in warm gold and vibrant colors at midnight, giant 2027 LED centerpiece spinning with fireworks bursting behind, festive night 8k --ar 9:20"
+    },
+    {
+      "wallpaper_id": 117,
+      "category_name": "Festive Countdown",
+      "wallpaper_name": "Cozy Fireplace 2027",
+      "wallpaper_thumbnail": "cozy-fireplace-2027.webp",
+      "wallpaper_url": "cozy-fireplace-2027.webp",
+      "wallpaper_type": "static",
+      "rewarded": false,
+      "prompt": "Warm crackling stone fireplace decorated with golden 2027 mantle letters, sparkling fairy lights, and two champagne flutes on a wooden coffee table, hygge new year atmosphere --ar 9:20"
+    },
+    {
+      "wallpaper_id": 118,
+      "category_name": "Festive Countdown",
+      "wallpaper_name": "Golden Confetti Shower 2027",
+      "wallpaper_thumbnail": "golden-confetti-shower-2027.webp",
+      "wallpaper_url": "golden-confetti-shower-2027.webp",
+      "wallpaper_type": "static",
+      "rewarded": true,
+      "prompt": "Upward camera angle looking into a dense shower of shimmering gold and rose gold foil confetti falling under bright spotlights, crisp glowing 2027 banner centered, joyful celebration --ar 9:20"
+    },
+    {
+      "wallpaper_id": 119,
+      "category_name": "Festive Countdown",
+      "wallpaper_name": "Neon Countdown Board 2027",
+      "wallpaper_thumbnail": "neon-countdown-board-2027.webp",
+      "wallpaper_url": "neon-countdown-board-2027.webp",
+      "wallpaper_type": "static",
+      "rewarded": false,
+      "prompt": "Retro-modern glowing digital countdown board showing 00:00:00 transitioning brightly into HAPPY 2027, surrounded by festive bokeh lights and floating streamers, dark night background --ar 9:20"
+    },
+    {
+      "wallpaper_id": 120,
+      "category_name": "Festive Countdown",
+      "wallpaper_name": "Midnight Yacht Party 2027",
+      "wallpaper_thumbnail": "midnight-yacht-party-2027.webp",
+      "wallpaper_url": "midnight-yacht-party-2027.webp",
+      "wallpaper_type": "static",
+      "rewarded": true,
+      "prompt": "View from the deck of a luxury yacht cruising on calm dark water at midnight, champagne bucket glowing in warm deck lights, massive 2027 fireworks lighting up the distant harbor skyline, 8k --ar 9:20"
     }
   ],
-  "more_apps": []
+  "more_apps": [
+    {
+      "id": 1,
+      "title": "Hacker Screen Wallpapers 4K",
+      "image": "https://cdn.jsdelivr.net/gh/orvixastudio/com.orvixa.hacker.screen.wallpapers@main/ic_launcher.png",
+      "url": "https://play.google.com/store/apps/details?id=com.orvixa.hacker.screen.wallpapers"
+    },
+    {
+      "id": 2,
+      "title": "4K Anime Live Wallpaper HD",
+      "image": "https://cdn.jsdelivr.net/gh/orvixastudio/com.orvixa.gome.animelivewallpaper@main/ic_launcher.png",
+      "url": "https://play.google.com/store/apps/details?id=com.orvixa.gome.animelivewallpaper"
+    },
+    {
+      "id": 3,
+      "title": "Fluid Wallpapers 3D Live 4K",
+      "image": "https://cdn.jsdelivr.net/gh/orvixastudio/com.orvixa.fluid.wallpapers.live3d@main/ic_launcher.png",
+      "url": "https://play.google.com/store/apps/details?id=com.orvixa.fluid.wallpapers.live3d"
+    }
+  ]
 }
