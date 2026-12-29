@@ -50,39 +50,39 @@
   "categories": [
     {
       "category_id": 1,
+      "category_name": "Live Motion 2027",
+      "category_image": "live-motion-2027.webp",
+      "prompt": "Dynamic motion video loop of glowing 2027 new year celebration, fluid particles, cinematic camera panning, ultra HD 8k animation --ar 16:9"
+    },
+    {
+      "category_id": 2,
       "category_name": "Fireworks 2027",
       "category_image": "fireworks-2027.webp",
       "prompt": "Spectacular 2027 new year fireworks display over a glowing modern city skyline, ultra HD, photorealistic, cinematic lighting, vibrant colors --ar 16:9"
     },
     {
-      "category_id": 2,
+      "category_id": 3,
       "category_name": "Golden Elegance",
       "category_image": "golden-elegance.webp",
       "prompt": "Luxurious 2027 typography in 3D golden metallic texture, dark black premium background with golden bokeh particles, highly detailed, 8k --ar 16:9"
     },
     {
-      "category_id": 3,
+      "category_id": 4,
       "category_name": "Neon Cyberpunk",
       "category_image": "neon-cyberpunk.webp",
       "prompt": "Cyberpunk futuristic city celebrating 2027 new year, glowing neon signs, holographic fireworks, synthwave aesthetic, rainy streets reflections --ar 16:9"
     },
     {
-      "category_id": 4,
+      "category_id": 5,
       "category_name": "Minimalist 2027",
       "category_image": "minimalist-2027.webp",
       "prompt": "Minimalist 2027 new year typography, clean vector art style, pastel colors, soft gradients, negative space, modern aesthetic wallpaper --ar 16:9"
     },
     {
-      "category_id": 5,
+      "category_id": 6,
       "category_name": "Festive Countdown",
       "category_image": "festive-countdown.webp",
       "prompt": "Aesthetic new year 2027 countdown celebration, falling confetti, champagne glasses clinking, festive party atmosphere, dramatic warm lighting --ar 16:9"
-    },
-    {
-      "category_id": 6,
-      "category_name": "Live Motion 2027",
-      "category_image": "live-motion-2027.webp",
-      "prompt": "Dynamic motion video loop of glowing 2027 new year celebration, fluid particles, cinematic camera panning, ultra HD 8k animation --ar 16:9"
     }
   ],
   "wallpapers": [
